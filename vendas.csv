@@ -1,0 +1,9 @@
+Data,Produto,Categoria,Quantidade,Preco_Unitario,Custo_Unitario,Vendedor
+2026-11-01,Notebook Pro,Eletronicos,3,4500.00,3200.00,Ana
+2026-11-02,Mouse Sem Fio,Acessorios,15,120.00,55.00,Carlos
+2026-11-03,Monitor 27pol,Eletronicos,5,1400.00,950.00,Ana
+2026-11-04,Teclado Mecanico,Acessorios,8,350.00,180.00,Beatriz
+2026-11-05,Cadeira Ergonomica,Moveis,4,1200.00,750.00,Carlos
+2026-11-06,Headset Gamer,Acessorios,10,280.00,130.00,Beatriz
+2026-11-07,Notebook Pro,Eletronicos,2,4500.00,3200.00,Carlos
+2026-11-08,Webcam Full HD,Acessorios,12,220.00,110.00,Ana
